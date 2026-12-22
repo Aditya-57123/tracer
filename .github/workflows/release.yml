@@ -47,7 +47,7 @@ jobs:
       - name: Download the CLIP models
         run: engine/.venv/Scripts/python installer/copy_models.py --download
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
