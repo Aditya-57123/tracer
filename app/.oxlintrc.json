@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }],
+    // The rules below only matter for the React Compiler, which this app does not use. They flag the deliberate 'latest value in a ref' pattern (useLatest, paged-files snapshot, canvas charts) and effects that reset state when inputs change.
+    "react/refs": "off",
+    "react/set-state-in-effect": "off",
+    "react/incompatible-library": "off"
+  }
+}

@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Tracer doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Please don't paste real file names, paths or document text** from your own index.
+        Describe them generically ("a 40 MB PDF in a OneDrive folder") or reproduce with the test library.
+        Security problems: see SECURITY.md instead.
+  - type: input
+    id: version
+    attributes:
+      label: Tracer version
+      description: Settings → About
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Map → Graph
+        2. Click …
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional, redact paths)
+      description: '%LOCALAPPDATA%\Tracer\logs\engine.log, the last ~50 lines around the problem. Remove personal paths.'
+      render: text

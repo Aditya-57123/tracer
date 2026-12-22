@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "areas": [
+    "Personal",
+    "Office",
+    "Projects",
+    "Deployment",
+    "Design & logos",
+    "Software & installers",
+    "Project data",
+    "Telegram",
+    "Code repos",
+    "Keys & secrets",
+    "Photo library",
+    "Old backups",
+    "Duplicates",
+    "Unsorted"
+  ],
+  "area_folders": [
+    "Personal",
+    "Office",
+    "Projects",
+    "Deployment",
+    "Design & logos",
+    "Software & installers",
+    "Project data"
+  ],
+  "grouped_areas": [
+    "Projects",
+    "Deployment",
+    "Design & logos",
+    "Office"
+  ],
+  "kind_folders": [
+    "Photos",
+    "Videos",
+    "Documents",
+    "Archives",
+    "Code",
+    "Code & data",
+    "Keys & certificates",
+    "Installers",
+    "DICOM scans",
+    "Audio",
+    "Web pages & emails",
+    "Design files",
+    "Other",
+    "Builds",
+    "Windows",
+    "Android",
+    "Apple",
+    "Linux"
+  ],
+  "duplicate_folders": [
+    "_Duplicates",
+    "Duplicates"
+  ],
+  "telegram_folders": [
+    "Telegram Desktop"
+  ],
+  "library_markers": [
+    "_Library"
+  ],
+  "library_folders": [
+    "Photos",
+    "Videos",
+    "Non-memories",
+    "Review",
+    "Documents"
+  ],
+  "old_backup_folders": [
+    "Backup",
+    "Backups",
+    "Old Backup",
+    "Old Backups",
+    "Old Laptop",
+    "Old PC",
+    "Pendrive",
+    "Pen Drive",
+    "Desktop",
+    "Document",
+    "Phone Backup",
+    "Mobile Backup"
+  ],
+  "work_onedrive_prefix": "OneDrive - ",
+  "work_onedrive_folders": {
+    "Screenshots": "Screenshots",
+    "Microsoft Teams": "Teams files",
+    "Recordings": "Meeting recordings"
+  },
+  "work_onedrive_default": "Work OneDrive",
+  "projects": [],
+  "office_groups": [
+    {
+      "name": "Hiring & resumes",
+      "match": "resum|\\bcv\\b|candidate|hiring|recruit|\\binterns?\\b|\\bjd\\b|job description|interview|question pape"
+    },
+    {
+      "name": "HR & appraisal",
+      "match": "\\bkra\\b|appraisal|work review|nomination|\\bepf\\b|\\bpf\\b|leave (dates|application)|payslip|pay slip|salary|offer letter|onboarding|relieving|experience letter|\\bhr\\b"
+    },
+    {
+      "name": "Finance",
+      "match": "invoice|\\bgst\\b|\\bvat\\b|purchase order|\\bpo\\b|quotation|\\bquote\\b|budget|expense|reimburse|ledger|balance sheet|profit (and|&) loss|\\bp ?& ?l\\b|payment advice|tax invoice|\\btds\\b|audit"
+    },
+    {
+      "name": "Legal & contracts",
+      "match": "contract|agreement|\\bnda\\b|\\bmou\\b|\\bsow\\b|terms (and|&) conditions|legal|lease|power of attorney|affidavit|notice"
+    },
+    {
+      "name": "Regulatory & quality",
+      "match": "iec\\s*62304|\\biso\\b|\\bmdr\\b|gspr|\\bsop\\b|\\bstp\\b|verification plan|testing approval|\\bemc\\b|\\bqc\\b|batch numbering|corrigendum|tender|clinical|protocol plan|security testing|appsec|test report|testing evidence|\\buat\\b|compliance"
+    },
+    {
+      "name": "Meetings & reports",
+      "match": "minutes of meeting|\\bmom\\b|weekly report|monthly report|status report|presentation|\\bdeck\\b|roadmap|meeting notes"
+    }
+  ],
+  "personal": "personal|wedding|invitation|birthday|anniversary|marriage|\\bhome\\b|family|\\btrip\\b|holiday|vacation|passport|aadhaa?r|pan card|voter id|driving licen[cs]e|boarding pass|\\bflight\\b|irctc|bank statement|insurance|\\bmovie|\\bsong\\b|\\bmy photos?\\b|passbook|medical report|prescription|marksheet|mark sheet|report card|degree certificate|my documents?",
+  "family": "\\b(mom|mum|mother|dad|father|grandma|grandpa|grandmother|grandfather|sister|brother|wife|husband|son|daughter|kids?|baby|family)\\b",
+  "deploy": "deploy|terraform|\\binfra\\b|\\biac\\b|docker|kubernetes|\\bk8s\\b|\\beks\\b|\\baks\\b|\\bgke\\b|\\bhelm\\b|\\bdmz\\b|ci\\s*cd|release note|handover|it setup|installation guide|quick\\s*setup|migration|\\baws\\b|azure|\\bgcp\\b|cost\\s*explorer|offline\\s*setup|server setup|^config$|^release$|^artifacts$",
+  "secret": "password|passwd|recovery\\s*codes?|backup\\s*codes?|credential|secret|\\btoken\\b|api\\s*key|access\\s*keys?\\b|private\\s*key|seed\\s*phrase|\\bmnemonic\\b|\\b2fa\\b",
+  "company": "",
+  "code_names": [
+    "requirements.txt",
+    "readme.md",
+    "package.json",
+    "tsconfig.json",
+    ".gitignore",
+    "dockerfile",
+    "makefile"
+  ],
+  "code_kinds": [
+    "Photos",
+    "Videos",
+    "Documents",
+    "Archives",
+    "Design files",
+    "Audio",
+    "DICOM scans"
+  ],
+  "code_min_image_bytes": 30000,
+  "kinds": [
+    {
+      "kind": "Keys & certificates",
+      "ext": [
+        ".pem",
+        ".key",
+        ".crt",
+        ".cer",
+        ".csr",
+        ".p12",
+        ".pfx",
+        ".jks",
+        ".keystore",
+        ".ppk",
+        ".env",
+        ".kdbx",
+        ".gpg",
+        ".asc",
+        ".ovpn"
+      ],
+      "names": [
+        ".env",
+        "id_rsa",
+        "id_ed25519",
+        "id_ecdsa",
+        "id_dsa"
+      ]
+    },
+    {
+      "kind": "Installers",
+      "ext": [
+        ".exe",
+        ".msi",
+        ".msix",
+        ".msixbundle",
+        ".appx",
+        ".appxbundle",
+        ".apk",
+        ".aab",
+        ".xapk",
+        ".ipa",
+        ".dmg",
+        ".pkg",
+        ".deb",
+        ".rpm",
+        ".dll",
+        ".appimage"
+      ]
+    },
+    {
+      "kind": "DICOM scans",
+      "ext": [
+        ".dcm",
+        ".dicom"
+      ]
+    },
+    {
+      "kind": "Audio",
+      "ext": [
+        ".mp3",
+        ".wav",
+        ".m4a",
+        ".aac",
+        ".ogg",
+        ".flac",
+        ".opus",
+        ".wma",
+        ".amr",
+        ".mid",
+        ".midi"
+      ]
+    },
+    {
+      "kind": "Archives",
+      "ext": [
+        ".zip",
+        ".rar",
+        ".7z",
+        ".tar",
+        ".gz",
+        ".tgz",
+        ".bz2",
+        ".xz",
+        ".iso",
+        ".cab",
+        ".zst"
+      ]
+    },
+    {
+      "kind": "Web pages & emails",
+      "ext": [
+        ".html",
+        ".htm",
+        ".mhtml",
+        ".mht",
+        ".eml",
+        ".msg",
+        ".url",
+        ".webloc"
+      ]
+    },
+    {
+      "kind": "Design files",
+      "ext": [
+        ".svg",
+        ".psd",
+        ".ai",
+        ".eps",
+        ".fig",
+        ".xd",
+        ".cdr",
+        ".sketch",
+        ".indd",
+        ".afdesign",
+        ".afphoto",
+        ".xcf",
+        ".blend",
+        ".ttf",
+        ".otf",
+        ".woff",
+        ".woff2"
+      ]
+    },
+    {
+      "kind": "Code & data",
+      "ext": [
+        ".py",
+        ".pyc",
+        ".js",
+        ".jsx",
+        ".ts",
+        ".tsx",
+        ".mjs",
+        ".cjs",
+        ".json",
+        ".yaml",
+        ".yml",
+        ".xml",
+        ".sql",
+        ".sh",
+        ".ps1",
+        ".bat",
+        ".cmd",
+        ".ipynb",
+        ".css",
+        ".scss",
+        ".java",
+        ".kt",
+        ".dart",
+        ".go",
+        ".rs",
+        ".c",
+        ".cpp",
+        ".h",
+        ".hpp",
+        ".cs",
+        ".php",
+        ".rb",
+        ".swift",
+        ".tf",
+        ".toml",
+        ".ini",
+        ".cfg",
+        ".lock",
+        ".gitignore",
+        ".sample",
+        ".map",
+        ".plist",
+        ".strings",
+        ".fa",
+        ".fasta",
+        ".example",
+        ".log",
+        ".db",
+        ".sqlite",
+        ".parquet",
+        ".pkl",
+        ".npy",
+        ".onnx",
+        ".pt",
+        ".h5"
+      ]
+    },
+    {
+      "kind": "Photos",
+      "ext": [
+        ".jpg",
+        ".jpeg",
+        ".jpe",
+        ".png",
+        ".heic",
+        ".heif",
+        ".hif",
+        ".webp",
+        ".gif",
+        ".bmp",
+        ".tif",
+        ".tiff",
+        ".avif",
+        ".jfif",
+        ".cr2",
+        ".cr3",
+        ".crw",
+        ".nef",
+        ".nrw",
+        ".arw",
+        ".srf",
+        ".sr2",
+        ".dng",
+        ".orf",
+        ".rw2",
+        ".raf",
+        ".srw",
+        ".pef",
+        ".x3f",
+        ".3fr",
+        ".iiq",
+        ".rwl",
+        ".erf",
+        ".kdc"
+      ]
+    },
+    {
+      "kind": "Videos",
+      "ext": [
+        ".mp4",
+        ".mov",
+        ".m4v",
+        ".3gp",
+        ".3g2",
+        ".mkv",
+        ".avi",
+        ".mts",
+        ".m2ts",
+        ".ts",
+        ".wmv",
+        ".webm",
+        ".mpg",
+        ".mpeg",
+        ".flv",
+        ".insv",
+        ".360"
+      ]
+    },
+    {
+      "kind": "Documents",
+      "ext": [
+        ".pdf",
+        ".doc",
+        ".docx",
+        ".docm",
+        ".xls",
+        ".xlsx",
+        ".xlsm",
+        ".ppt",
+        ".pptx",
+        ".pptm",
+        ".odt",
+        ".ods",
+        ".odp",
+        ".rtf",
+        ".txt",
+        ".csv",
+        ".tsv",
+        ".md",
+        ".pages",
+        ".numbers",
+        ".epub",
+        ".xps",
+        ".one",
+        ".gdoc",
+        ".gsheet",
+        ".gslides"
+      ]
+    }
+  ]
+}

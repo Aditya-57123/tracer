@@ -1,0 +1,50 @@
+{
+  "_comment": "Example personal rules. Copy to %LOCALAPPDATA%\\Tracer\\rules.json (or edit in Settings > Rules). Entries here are merged over rules/default.json: lists of named entries merge by name, everything else replaces the default. All names below are made up; replace them with your own.",
+  "projects": [
+    {
+      "name": "Helios",
+      "match": "\\bhelios\\b|helios[_ -]?(app|build|notes)"
+    },
+    {
+      "name": "Zephyr",
+      "match": "\\bzephyr\\b"
+    },
+    {
+      "name": "Garden Planner",
+      "keywords": [
+        "garden planner",
+        "garden plan",
+        "seedlings"
+      ]
+    },
+    {
+      "name": "Thesis",
+      "match": "\\bthesis\\b|dissertation"
+    },
+    {
+      "name": "Home Renovation",
+      "keywords": [
+        "renovation",
+        "kitchen remodel",
+        "floor plan"
+      ]
+    }
+  ],
+  "office_groups": [
+    {
+      "name": "Riverside office",
+      "keywords": [
+        "riverside"
+      ]
+    }
+  ],
+  "company": "\\bacme\\b",
+  "family": "\\b(mom|mum|dad|papa|mama|grandma|grandpa|granny|family)\\b",
+  "personal_extra": "\\bpassport\\b|\\brecipes?\\b",
+  "old_backup_folders": [
+    "Backup",
+    "Old Laptop",
+    "Pendrive",
+    "USB Backup"
+  ]
+}
