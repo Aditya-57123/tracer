@@ -25,7 +25,7 @@ to rank the user's own photos for the user's own searches.
 `engine\bin\ffmpeg.exe` and `ffprobe.exe` make video thumbnails and read video metadata. Tracer starts them as
 separate programs and does not link them.
 
-- **Release builds** use an **LGPL v2.1+** build from [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds)
+- **Release builds** use an **LGPL v3** build (`--enable-version3`, no `--enable-gpl`) from [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds)
   (`*-win64-lgpl-*.zip`). It has no GPL-only parts such as x264 or x265.
 - **Source code:** [ffmpeg.org/download.html](https://ffmpeg.org/download.html), and the exact build recipe at
   [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds).
@@ -67,6 +67,6 @@ separate programs and does not link them.
 
 ## LGPL libraries: your rights
 
-libheif, libde265, GEOS and the LGPL FFmpeg build are used unmodified as separate DLLs or programs. You may
+libheif, libde265, GEOS and the LGPL v3 FFmpeg build are used unmodified as separate DLLs or programs. You may
 replace them with your own builds of the same libraries. Their source code is available from the projects
 linked above.

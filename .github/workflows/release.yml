@@ -70,7 +70,8 @@ jobs:
           New-Item -ItemType Directory -Force out | Out-Null
           Copy-Item $exe.FullName out/
           $hash = (Get-FileHash (Join-Path out $exe.Name) -Algorithm SHA256).Hash.ToLower()
-          "$hash  $($exe.Name)" | Out-File out/SHA256SUMS.txt -Encoding ascii
+          # LF line ending so `sha256sum -c SHA256SUMS.txt` works on Linux/macOS/Git Bash too
+          [IO.File]::WriteAllText((Join-Path $PWD "out/SHA256SUMS.txt"), "$hash  $($exe.Name)`n")
           Get-Content out/SHA256SUMS.txt
 
       - name: Upload build artifact
