@@ -25,7 +25,6 @@ use std::process::ChildStderr;
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
-use rand::RngCore;
 use serde::{Deserialize, Serialize};
 use tauri::{AppHandle, Emitter, Manager};
 
@@ -126,7 +125,8 @@ fn stop_running(mut r: Running, grace: Duration) {
 
 fn new_token() -> String {
     let mut bytes = [0u8; 32];
-    rand::rngs::OsRng.fill_bytes(&mut bytes);
+    // Random bytes straight from the OS (BCryptGenRandom on Windows).
+    getrandom::fill(&mut bytes).expect("OS random generator unavailable");
     bytes.iter().map(|b| format!("{b:02x}")).collect()
 }
 
