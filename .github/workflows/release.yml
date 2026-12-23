@@ -20,7 +20,7 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v7
         with:
@@ -88,7 +88,7 @@ jobs:
       # See CODE_SIGNING_POLICY.md and https://docs.signpath.io/trusted-build-systems/github
       #
       # - name: Sign with SignPath
-      #   uses: signpath/github-action-submit-signing-request@v1
+      #   uses: signpath/github-action-submit-signing-request@v3
       #   with:
       #     api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
       #     organization-id: <your-organization-id>

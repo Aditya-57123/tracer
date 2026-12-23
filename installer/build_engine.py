@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import importlib.util
+import json
 import os
 import shutil
 import subprocess
@@ -78,6 +79,44 @@ def find_ffmpeg(explicit: str | None) -> tuple[Path | None, Path | None]:
     return (Path(ff) if ff else None), (Path(fp) if fp else None)
 
 
+def app_version() -> str:
+    """The one release version, from tauri.conf.json (it also stamps tracer.exe and the installer)."""
+    conf = json.loads((ROOT / "app" / "src-tauri" / "tauri.conf.json").read_text(encoding="utf-8"))
+    return conf["version"]
+
+
+def write_version_file(version: str) -> Path:
+    """Windows version resource for tracer-engine.exe. Code signing (SignPath) requires every signed
+    file to carry the product name "Tracer" and the same product version as the rest of the release."""
+    nums = [int(n) for n in version.split("-")[0].split(".")][:3]
+    nums += [0] * (4 - len(nums))
+    t = tuple(nums)
+    fields = {
+        "CompanyName": "Tracer contributors",
+        "FileDescription": "Tracer engine",
+        "FileVersion": version,
+        "InternalName": "tracer-engine",
+        "LegalCopyright": "Copyright (c) 2026 Aditya Raj Mangalam and Tracer contributors. MIT License.",
+        "OriginalFilename": "tracer-engine.exe",
+        "ProductName": "Tracer",
+        "ProductVersion": version,
+    }
+    strings = ",\n          ".join(f"StringStruct({k!r}, {v!r})" for k, v in fields.items())
+    text = f"""VSVersionInfo(
+  ffi=FixedFileInfo(filevers={t}, prodvers={t}, mask=0x3f, flags=0x0, OS=0x40004,
+                    fileType=0x1, subtype=0x0, date=(0, 0)),
+  kids=[
+    StringFileInfo([StringTable('040904B0', [
+          {strings}])]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
+"""
+    path = WORK / "version_info.txt"
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--clean", action="store_true")
@@ -112,6 +151,7 @@ def main() -> int:
         "--exclude-module", "tkinter",
         "--exclude-module", "matplotlib",
         "--exclude-module", "pytest",
+        "--version-file", str(write_version_file(app_version())),
     ]
     icon = ROOT / "app" / "src-tauri" / "icons" / "icon.ico"
     if icon.is_file():
